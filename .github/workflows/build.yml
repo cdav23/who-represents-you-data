@@ -1,0 +1,39 @@
+name: Daily officeholders
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 10 * * *"   # backup only; the main trigger is an outside call early each morning (Eastern)
+permissions:
+  contents: write
+concurrency:
+  group: daily-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Start from the last published feed (kept if a source is down)
+        run: |
+          mkdir -p feed
+          git fetch -q origin feed && git archive origin/feed | tar -x -C feed || true
+      - name: Build every state
+        working-directory: model
+        run: python build.py
+      - name: Publish the feed (feed branch, latest only)
+        run: |
+          mkdir -p /tmp/feed && cp feed/*.json /tmp/feed/
+          cd /tmp/feed
+          git init -q -b feed
+          git config user.name "who-represents-you-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Feed $(date -u '+%Y-%m-%d %H:%MZ')"
+          for i in 1 2 3; do git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" feed && exit 0; sleep 10; done
+          exit 1

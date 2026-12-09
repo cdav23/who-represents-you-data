@@ -1,0 +1,6 @@
+{
+  "_note": "Hand-kept dates the computed November generals don't cover: primaries, odd-year states, specials. {ST: [{d, k: primary|general|special, o: [offices]}]}. A hand 'general' replaces the computed one for that year; a primary with no 'o' copies the next general's offices. Check each cycle.",
+  "_sources": "NC: G.S. 163-1(b) March primary (Tuesday after first Monday in March). LA: sos.la.gov 2027 calendar (subject to change by the legislature).",
+  "NC": [{"d": "2028-03-07", "k": "primary"}],
+  "LA": [{"d": "2027-10-09", "k": "primary"}, {"d": "2027-11-20", "k": "general", "o": ["GOVERNOR", "STATE OFFICES", "LEGISLATURE"]}]
+}
