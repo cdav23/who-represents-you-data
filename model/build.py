@@ -101,10 +101,11 @@ def congress():
             else:
                 break
         nm = p["name"]
+        wiki = re.sub(r"\s*\(.*\)\s*$", "", (p.get("id") or {}).get("wikipedia") or "").strip()
         first = nm.get("nickname") or nm["first"]
         m = re.search(r"\((.+?)\)", first)
         first = m.group(1) if m else first
-        name = fold(first + " " + nm["last"] + ((" " + nm["suffix"]) if nm.get("suffix") else ""))
+        name = fold(wiki) if wiki and nm["last"].split()[-1] in wiki else fold(first + " " + nm["last"] + ((" " + nm["suffix"]) if nm.get("suffix") else ""))
         rec = {"n": name, "p": party(last.get("party")), "since": int(since[:4]), "to": int(last["end"][:4]),
                "to_m": int(last["end"][5:7]), "ph": last.get("phone") or ""}
         st = out.setdefault(last["state"], {"sen": [], "house": {}})
