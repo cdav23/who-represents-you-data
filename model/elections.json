@@ -1,6 +1,49 @@
 {
   "_note": "Hand-kept dates the computed November generals don't cover: primaries, odd-year states, specials. {ST: [{d, k: primary|general|special, o: [offices]}]}. A hand 'general' replaces the computed one for that year; a primary with no 'o' copies the next general's offices. Check each cycle.",
-  "_sources": "NC: G.S. 163-1(b) March primary (Tuesday after first Monday in March). LA: sos.la.gov 2027 calendar (subject to change by the legislature).",
-  "NC": [{"d": "2028-03-07", "k": "primary"}],
-  "LA": [{"d": "2027-10-09", "k": "primary"}, {"d": "2027-11-20", "k": "general", "o": ["GOVERNOR", "STATE OFFICES", "LEGISLATURE"]}]
+  "_sources": "NC: G.S. 163-1(b) March primary (Tuesday after first Monday in March). LA: sos.la.gov 2027 calendar (subject to change by the legislature). KY: elect.ky.gov 2027 calendar (primary Tuesday after third Monday in May). VA: Code 24.2-515 (third Tuesday in June). NJ: nj.gov 2027 primary timeline (bill S4445 would move it to June 15 - recheck). MS: sos.ms.gov 2026-2027 calendar.",
+  "NC": [
+    {
+      "d": "2028-03-07",
+      "k": "primary"
+    }
+  ],
+  "LA": [
+    {
+      "d": "2027-10-09",
+      "k": "primary"
+    },
+    {
+      "d": "2027-11-20",
+      "k": "general",
+      "o": [
+        "GOVERNOR",
+        "STATE OFFICES",
+        "LEGISLATURE"
+      ]
+    }
+  ],
+  "KY": [
+    {
+      "d": "2027-05-18",
+      "k": "primary"
+    }
+  ],
+  "VA": [
+    {
+      "d": "2027-06-15",
+      "k": "primary"
+    }
+  ],
+  "NJ": [
+    {
+      "d": "2027-06-08",
+      "k": "primary"
+    }
+  ],
+  "MS": [
+    {
+      "d": "2027-08-03",
+      "k": "primary"
+    }
+  ]
 }
