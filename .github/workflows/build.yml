@@ -2,7 +2,7 @@ name: Daily officeholders
 on:
   workflow_dispatch:
   schedule:
-    - cron: "40 10 * * *"   # backup only; the main trigger is an outside call early each morning (Eastern)
+    - cron: "40 10 * * 1"   # backup only; the main trigger is an outside call Monday mornings (Eastern)
 permissions:
   contents: write
 concurrency:

@@ -269,6 +269,8 @@ def elections(st, today, fed, sw, hand):
         if e["k"] == "primary" and not e.get("o"):
             nxt = next((x for x in ev[i + 1:] if x["k"] == "general"), None)
             e["o"] = nxt["o"] if nxt else []
+            if e.get("np"):   # presidential primary held on another day
+                e["o"] = [o for o in e["o"] if o != "PRESIDENT"]
     return ev[:3]
 
 

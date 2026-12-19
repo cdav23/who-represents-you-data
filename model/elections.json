@@ -1,6 +1,6 @@
 {
-  "_note": "Hand-kept dates the computed November generals don't cover: primaries, odd-year states, specials. {ST: [{d, k: primary|general|special, o: [offices]}]}. A hand 'general' replaces the computed one for that year; a primary with no 'o' copies the next general's offices. Check each cycle.",
-  "_sources": "NC: G.S. 163-1(b) March primary (Tuesday after first Monday in March). LA: sos.la.gov 2027 calendar (subject to change by the legislature). KY: elect.ky.gov 2027 calendar (primary Tuesday after third Monday in May). VA: Code 24.2-515 (third Tuesday in June). NJ: nj.gov 2027 primary timeline (bill S4445 would move it to June 15 - recheck). MS: sos.ms.gov 2026-2027 calendar.",
+  "_note": "Hand-kept dates the computed November generals don't cover: primaries, odd-year states, specials. {ST: [{d, k: primary|general|special, o: [offices]}]}. A hand 'general' replaces the computed one for that year; a primary with no 'o' copies the next general's offices. Check each cycle. np: true = the presidential primary is on another day, so PRESIDENT is left off that primary.",
+  "_sources": "NC: G.S. 163-1(b) March primary (Tuesday after first Monday in March). LA: sos.la.gov 2027 calendar (subject to change by the legislature). KY: elect.ky.gov 2027 calendar (primary Tuesday after third Monday in May). VA: Code 24.2-515 (third Tuesday in June). NJ: nj.gov 2027 primary timeline (bill S4445 would move it to June 15 - recheck). MS: sos.ms.gov 2026-2027 calendar. 2028 primaries (added 12/19/2026) = each state's regular primary for Congress and state offices, from the day rule in state law (e.g. 'third Tuesday in May'), checked against the 2024 dates; presidential primaries are separate and not listed (2028 calendar not set). Not listed, dates not fixed by a standing rule or under change: AZ, LA, MD, MA, NJ, DC. Recheck all in early 2028.",
   "NC": [
     {
       "d": "2028-03-07",
@@ -26,12 +26,21 @@
     {
       "d": "2027-05-18",
       "k": "primary"
+    },
+    {
+      "d": "2028-05-16",
+      "k": "primary"
     }
   ],
   "VA": [
     {
       "d": "2027-06-15",
       "k": "primary"
+    },
+    {
+      "d": "2028-06-20",
+      "k": "primary",
+      "np": true
     }
   ],
   "NJ": [
@@ -44,6 +53,276 @@
     {
       "d": "2027-08-03",
       "k": "primary"
+    },
+    {
+      "d": "2028-03-14",
+      "k": "primary"
+    }
+  ],
+  "AL": [
+    {
+      "d": "2028-03-07",
+      "k": "primary"
+    }
+  ],
+  "AK": [
+    {
+      "d": "2028-08-15",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "AR": [
+    {
+      "d": "2028-03-07",
+      "k": "primary"
+    }
+  ],
+  "CA": [
+    {
+      "d": "2028-03-07",
+      "k": "primary"
+    }
+  ],
+  "CO": [
+    {
+      "d": "2028-06-27",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "CT": [
+    {
+      "d": "2028-08-08",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "DE": [
+    {
+      "d": "2028-09-12",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "FL": [
+    {
+      "d": "2028-08-22",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "GA": [
+    {
+      "d": "2028-05-23",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "HI": [
+    {
+      "d": "2028-08-12",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "ID": [
+    {
+      "d": "2028-05-16",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "IL": [
+    {
+      "d": "2028-03-21",
+      "k": "primary"
+    }
+  ],
+  "IN": [
+    {
+      "d": "2028-05-02",
+      "k": "primary"
+    }
+  ],
+  "IA": [
+    {
+      "d": "2028-06-06",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "KS": [
+    {
+      "d": "2028-08-01",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "ME": [
+    {
+      "d": "2028-06-13",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "MI": [
+    {
+      "d": "2028-08-08",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "MN": [
+    {
+      "d": "2028-08-08",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "MO": [
+    {
+      "d": "2028-08-08",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "MT": [
+    {
+      "d": "2028-06-06",
+      "k": "primary"
+    }
+  ],
+  "NE": [
+    {
+      "d": "2028-05-09",
+      "k": "primary"
+    }
+  ],
+  "NV": [
+    {
+      "d": "2028-06-13",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "NH": [
+    {
+      "d": "2028-09-12",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "NM": [
+    {
+      "d": "2028-06-06",
+      "k": "primary"
+    }
+  ],
+  "ND": [
+    {
+      "d": "2028-06-13",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "OH": [
+    {
+      "d": "2028-03-21",
+      "k": "primary"
+    }
+  ],
+  "OK": [
+    {
+      "d": "2028-06-20",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "OR": [
+    {
+      "d": "2028-05-16",
+      "k": "primary"
+    }
+  ],
+  "PA": [
+    {
+      "d": "2028-04-25",
+      "k": "primary"
+    }
+  ],
+  "RI": [
+    {
+      "d": "2028-09-12",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "SC": [
+    {
+      "d": "2028-06-13",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "SD": [
+    {
+      "d": "2028-06-06",
+      "k": "primary"
+    }
+  ],
+  "TN": [
+    {
+      "d": "2028-08-03",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "TX": [
+    {
+      "d": "2028-03-07",
+      "k": "primary"
+    }
+  ],
+  "UT": [
+    {
+      "d": "2028-06-27",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "VT": [
+    {
+      "d": "2028-08-08",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "WA": [
+    {
+      "d": "2028-08-01",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "WV": [
+    {
+      "d": "2028-05-09",
+      "k": "primary"
+    }
+  ],
+  "WI": [
+    {
+      "d": "2028-08-08",
+      "k": "primary",
+      "np": true
+    }
+  ],
+  "WY": [
+    {
+      "d": "2028-08-22",
+      "k": "primary",
+      "np": true
     }
   ]
 }
