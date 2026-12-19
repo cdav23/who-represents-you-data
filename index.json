@@ -1,0 +1,587 @@
+{
+"updated": "2026-12-19",
+"states": {
+"AL": {
+"sen": 2,
+"house": 7,
+"up": 35,
+"lo": 105,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"AK": {
+"sen": 2,
+"house": 1,
+"up": 20,
+"lo": 40,
+"sw": [
+"gov",
+"ltg"
+]
+},
+"AZ": {
+"sen": 2,
+"house": 9,
+"up": 30,
+"lo": 30,
+"sw": [
+"ag",
+"gov",
+"sos"
+]
+},
+"AR": {
+"sen": 2,
+"house": 4,
+"up": 34,
+"lo": 100,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"CA": {
+"sen": 2,
+"house": 52,
+"up": 40,
+"lo": 80,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"CO": {
+"sen": 2,
+"house": 8,
+"up": 35,
+"lo": 65,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"CT": {
+"sen": 2,
+"house": 5,
+"up": 36,
+"lo": 151,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"DE": {
+"sen": 2,
+"house": 1,
+"up": 21,
+"lo": 41,
+"sw": [
+"ag",
+"gov",
+"ltg"
+]
+},
+"FL": {
+"sen": 2,
+"house": 27,
+"up": 39,
+"lo": 120,
+"sw": [
+"ag",
+"gov",
+"ltg"
+]
+},
+"GA": {
+"sen": 2,
+"house": 14,
+"up": 55,
+"lo": 180,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"HI": {
+"sen": 2,
+"house": 2,
+"up": 25,
+"lo": 51,
+"sw": [
+"gov",
+"ltg"
+]
+},
+"ID": {
+"sen": 2,
+"house": 2,
+"up": 35,
+"lo": 70,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"IL": {
+"sen": 2,
+"house": 17,
+"up": 59,
+"lo": 118,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"IN": {
+"sen": 2,
+"house": 9,
+"up": 50,
+"lo": 100,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"IA": {
+"sen": 2,
+"house": 4,
+"up": 49,
+"lo": 99,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"KS": {
+"sen": 2,
+"house": 4,
+"up": 40,
+"lo": 125,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"KY": {
+"sen": 2,
+"house": 6,
+"up": 38,
+"lo": 100,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"LA": {
+"sen": 2,
+"house": 6,
+"up": 38,
+"lo": 103,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"ME": {
+"sen": 2,
+"house": 2,
+"up": 35,
+"lo": 153,
+"sw": [
+"gov"
+]
+},
+"MD": {
+"sen": 2,
+"house": 8,
+"up": 47,
+"lo": 71,
+"sw": [
+"ag",
+"gov",
+"ltg"
+]
+},
+"MA": {
+"sen": 2,
+"house": 9,
+"up": 40,
+"lo": 157,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"MI": {
+"sen": 2,
+"house": 13,
+"up": 38,
+"lo": 110,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"MN": {
+"sen": 2,
+"house": 8,
+"up": 67,
+"lo": 133,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"MS": {
+"sen": 2,
+"house": 4,
+"up": 51,
+"lo": 120,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"MO": {
+"sen": 2,
+"house": 8,
+"up": 33,
+"lo": 155,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"MT": {
+"sen": 2,
+"house": 2,
+"up": 50,
+"lo": 100,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"NE": {
+"sen": 2,
+"house": 3,
+"up": 49,
+"lo": 0,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"NV": {
+"sen": 2,
+"house": 4,
+"up": 21,
+"lo": 42,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"NH": {
+"sen": 2,
+"house": 2,
+"up": 24,
+"lo": 199,
+"sw": [
+"gov"
+]
+},
+"NJ": {
+"sen": 2,
+"house": 12,
+"up": 40,
+"lo": 40,
+"sw": [
+"gov",
+"ltg"
+]
+},
+"NM": {
+"sen": 2,
+"house": 3,
+"up": 42,
+"lo": 67,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"NY": {
+"sen": 2,
+"house": 26,
+"up": 62,
+"lo": 150,
+"sw": [
+"ag",
+"gov",
+"ltg"
+]
+},
+"NC": {
+"sen": 2,
+"house": 14,
+"up": 50,
+"lo": 120,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"ND": {
+"sen": 2,
+"house": 1,
+"up": 47,
+"lo": 48,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"OH": {
+"sen": 2,
+"house": 15,
+"up": 32,
+"lo": 98,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"OK": {
+"sen": 2,
+"house": 5,
+"up": 47,
+"lo": 99,
+"sw": [
+"ag",
+"gov",
+"ltg"
+]
+},
+"OR": {
+"sen": 2,
+"house": 6,
+"up": 30,
+"lo": 60,
+"sw": [
+"ag",
+"gov",
+"sos"
+]
+},
+"PA": {
+"sen": 2,
+"house": 17,
+"up": 50,
+"lo": 203,
+"sw": [
+"ag",
+"gov",
+"ltg"
+]
+},
+"RI": {
+"sen": 2,
+"house": 2,
+"up": 38,
+"lo": 74,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"SC": {
+"sen": 2,
+"house": 7,
+"up": 46,
+"lo": 124,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"SD": {
+"sen": 2,
+"house": 1,
+"up": 35,
+"lo": 37,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"TN": {
+"sen": 2,
+"house": 9,
+"up": 33,
+"lo": 98,
+"sw": [
+"gov",
+"ltg"
+]
+},
+"TX": {
+"sen": 2,
+"house": 37,
+"up": 30,
+"lo": 148,
+"sw": [
+"ag",
+"gov",
+"ltg"
+]
+},
+"UT": {
+"sen": 2,
+"house": 4,
+"up": 29,
+"lo": 74,
+"sw": [
+"ag",
+"gov",
+"ltg"
+]
+},
+"VT": {
+"sen": 2,
+"house": 1,
+"up": 16,
+"lo": 109,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"VA": {
+"sen": 2,
+"house": 11,
+"up": 40,
+"lo": 99,
+"sw": [
+"ag",
+"gov",
+"ltg"
+]
+},
+"WA": {
+"sen": 2,
+"house": 10,
+"up": 49,
+"lo": 49,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"WV": {
+"sen": 2,
+"house": 2,
+"up": 17,
+"lo": 100,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"WI": {
+"sen": 2,
+"house": 8,
+"up": 33,
+"lo": 99,
+"sw": [
+"ag",
+"gov",
+"ltg",
+"sos"
+]
+},
+"WY": {
+"sen": 2,
+"house": 1,
+"up": 31,
+"lo": 62,
+"sw": [
+"gov",
+"sos"
+]
+},
+"DC": {
+"sen": 0,
+"house": 1,
+"up": 10,
+"lo": 0,
+"sw": [
+"ag"
+]
+}
+}
+}
